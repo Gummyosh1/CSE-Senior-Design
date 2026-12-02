@@ -1,0 +1,220 @@
+Loading net-file from 'osm.net.xml.gz' ... done (458ms).
+Loading additional-files from 'osm.poly.xml.gz' ... done (174ms).
+Loading additional-files from 'output.add.xml' ... done (29ms).
+Loading route-files incrementally from 'osm.passenger.trips.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Vehicle 'veh30' performs emergency braking on lane ':cluster_12824065193_178357926_5056924952_1_0' with decel=9.00, wished=4.50, severity=1.00, time=217.50.
+Warning: Vehicle 'veh65' performs emergency braking on lane '-61831177#0_1' with decel=9.00, wished=4.50, severity=1.00, time=228.70.
+Warning: Vehicle 'veh65' performs emergency stop at the end of lane '-61831177#0_1' because of a red traffic light (decel=-21.65, offset=0.03), time=230.10.
+Warning: Vehicle 'veh44' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=230.10.
+Warning: Vehicle 'veh44' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=230.30.
+Warning: Vehicle 'veh44' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=230.50.
+Warning: Vehicle 'veh44' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=230.80.
+Warning: Vehicle 'veh44' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=231.00.
+Warning: Vehicle 'veh44' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=231.20.
+Warning: Vehicle 'veh44' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=231.40.
+Warning: Vehicle 'veh44' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=231.60.
+Warning: Vehicle 'veh65' performs emergency braking on lane ':cluster_1134157054_178330150_2167226969_770354853_#3more_4_0' with decel=9.00, wished=4.50, severity=1.00, time=261.50.
+Warning: Vehicle 'veh44' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=280.60.
+Warning: Vehicle 'veh89' performs emergency braking on lane '1301642767#3_0' with decel=9.00, wished=4.50, severity=1.00, time=313.00.
+Warning: Vehicle 'veh89' performs emergency stop at the end of lane '1301642767#3_0' because of a red traffic light (decel=-18.92, offset=0.99), time=313.00.
+Warning: Vehicle 'veh80' performs emergency braking on lane '-387453492#0_0' with decel=9.00, wished=4.50, severity=1.00, time=324.10.
+Warning: Vehicle 'veh95' performs emergency braking on lane '-146201777#3_2' with decel=9.00, wished=4.50, severity=1.00, time=334.10.
+Warning: Vehicle 'veh44' performs emergency braking on lane '-1360868792#1_1' with decel=9.00, wished=4.50, severity=1.00, time=343.90.
+Warning: Vehicle 'veh95' performs emergency braking on lane '248954405#4_0' with decel=9.00, wished=4.50, severity=1.00, time=379.50.
+Warning: Vehicle 'veh112' performs emergency braking on lane '658614770#6_0' with decel=9.00, wished=4.50, severity=1.00, time=412.80.
+Warning: Vehicle 'veh95' performs emergency braking on lane '17186983_0' with decel=9.00, wished=4.50, severity=1.00, time=497.30.
+Warning: Vehicle 'veh128' performs emergency braking on lane '-656588858#0_0' with decel=9.00, wished=4.50, severity=1.00, time=499.30.
+Warning: Vehicle 'veh128' performs emergency braking on lane '-656588858#0_0' with decel=9.00, wished=4.50, severity=1.00, time=499.50.
+Warning: Vehicle 'veh71' performs emergency braking on lane ':cluster_12824065193_178357926_5056924952_1_0' with decel=9.00, wished=4.50, severity=1.00, time=499.50.
+Warning: Vehicle 'veh128' performs emergency braking on lane '-656588858#0_0' with decel=9.00, wished=4.50, severity=1.00, time=499.70.
+Warning: Vehicle 'veh128' performs emergency braking on lane '-656588858#0_0' with decel=9.00, wished=4.50, severity=1.00, time=499.90.
+Warning: Vehicle 'veh128' performs emergency braking on lane ':11246300685_3_0' with decel=9.00, wished=4.50, severity=1.00, time=500.10.
+Warning: Vehicle 'veh128' performs emergency braking on lane '-1360868792#1_0' with decel=9.00, wished=4.50, severity=1.00, time=500.60.
+Warning: Vehicle 'veh103' performs emergency braking on lane '-17177121#3_0' with decel=9.00, wished=4.50, severity=1.00, time=575.30.
+Warning: Vehicle 'veh169' performs emergency braking on lane '-656588857#1_1' with decel=9.00, wished=4.50, severity=1.00, time=594.30.
+Warning: Vehicle 'veh175' performs emergency braking on lane '523954507#0_2' with decel=9.00, wished=4.50, severity=1.00, time=615.40.
+Warning: Vehicle 'veh175' performs emergency stop at the end of lane '-523954507#1_1' because of a red traffic light (decel=-17.49, offset=0.13), time=617.10.
+Warning: Vehicle 'veh142' performs emergency braking on lane ':cluster_12824065193_178357926_5056924952_1_0' with decel=9.00, wished=4.50, severity=1.00, time=668.60.
+Warning: Vehicle 'veh141' performs emergency braking on lane '-17177121#6_0' with decel=9.00, wished=4.50, severity=1.00, time=674.20.
+Warning: Vehicle 'veh141' performs emergency braking on lane ':7601267225_4_0' with decel=9.00, wished=4.50, severity=1.00, time=676.20.
+Warning: Vehicle 'veh196' performs emergency braking on lane '1378263999#0_0' with decel=9.00, wished=4.50, severity=1.00, time=689.90.
+Warning: Vehicle 'veh196' performs emergency braking on lane ':cluster_178357933_5056941710_5489176459_5489176461_#1more_9_0' with decel=9.00, wished=4.50, severity=1.00, time=691.80.
+Warning: Vehicle 'veh196' performs emergency braking on lane '656608906#1_0' with decel=9.00, wished=4.50, severity=1.00, time=692.20.
+Warning: Vehicle 'veh220' performs emergency braking on lane '916111432#3_0' with decel=9.00, wished=4.50, severity=1.00, time=773.60.
+Warning: Vehicle 'veh220' performs emergency stop at the end of lane '916111432#4_0' because of a red traffic light (decel=-13.90, offset=0.36), time=775.90.
+Warning: Vehicle 'veh234' performs emergency braking on lane '17178704#5_0' with decel=9.00, wished=4.50, severity=1.00, time=862.30.
+Warning: Vehicle 'veh224' performs emergency braking on lane '186873039#2_0' with decel=9.00, wished=4.50, severity=1.00, time=889.40.
+Warning: Vehicle 'veh224' performs emergency braking on lane '186873039#2_0' with decel=9.00, wished=4.50, severity=1.00, time=889.60.
+Warning: Vehicle 'veh252' performs emergency braking on lane '17186983_0' with decel=9.00, wished=4.50, severity=1.00, time=922.90.
+Warning: Vehicle 'veh246' performs emergency braking on lane ':cluster_12824065193_178357926_5056924952_1_0' with decel=9.00, wished=4.50, severity=1.00, time=967.50.
+Warning: Vehicle 'veh269' performs emergency braking on lane '-17177121#4_0' with decel=9.00, wished=4.50, severity=1.00, time=971.10.
+Warning: Vehicle 'veh269' performs emergency braking on lane ':7601267225_4_0' with decel=9.00, wished=4.50, severity=1.00, time=971.30.
+Warning: Vehicle 'veh269' performs emergency braking on lane ':7601267225_4_0' with decel=9.00, wished=4.50, severity=1.00, time=971.50.
+Warning: Vehicle 'veh269' performs emergency braking on lane '-17177121#3_0' with decel=9.00, wished=4.50, severity=1.00, time=971.70.
+Warning: Vehicle 'veh214' performs emergency braking on lane '-656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1040.50.
+Warning: Vehicle 'veh214' performs emergency braking on lane '-656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1040.80.
+Warning: Vehicle 'veh214' performs emergency braking on lane '-656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1041.00.
+Warning: Vehicle 'veh214' performs emergency braking on lane '-656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1041.20.
+Warning: Vehicle 'veh214' performs emergency braking on lane ':1254285270_0_0' with decel=9.00, wished=4.50, severity=1.00, time=1041.40.
+Warning: Vehicle 'veh214' performs emergency braking on lane ':1254285270_0_0' with decel=9.00, wished=4.50, severity=1.00, time=1041.60.
+Warning: Vehicle 'veh284' performs emergency braking on lane ':cluster_11329274992_3517517543_3649314714_1_0' with decel=9.00, wished=4.50, severity=1.00, time=1052.10.
+Warning: Vehicle 'veh274' performs emergency braking on lane '17189074#2_1' with decel=9.00, wished=4.50, severity=1.00, time=1061.40.
+Warning: Vehicle 'veh274' performs emergency braking on lane '17189074#2_1' with decel=9.00, wished=4.50, severity=1.00, time=1061.70.
+Warning: Vehicle 'veh274' performs emergency braking on lane '17189074#2_1' with decel=9.00, wished=4.50, severity=1.00, time=1061.90.
+Warning: Vehicle 'veh274' performs emergency braking on lane '17189074#2_1' with decel=9.00, wished=4.50, severity=1.00, time=1062.10.
+Warning: Vehicle 'veh274' performs emergency braking on lane ':cluster_12776958292_178329767_5_1' with decel=9.00, wished=4.50, severity=1.00, time=1062.30.
+Warning: Vehicle 'veh274' performs emergency braking on lane ':cluster_12776958292_178329767_5_1' with decel=9.00, wished=4.50, severity=1.00, time=1062.50.
+Warning: Vehicle 'veh274' performs emergency braking on lane ':cluster_12776958292_178329767_5_1' with decel=9.00, wished=4.50, severity=1.00, time=1062.70.
+Warning: Vehicle 'veh284' performs emergency braking on lane '1365950569#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1095.90.
+Warning: Vehicle 'veh319' performs emergency braking on lane '-658614774#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1121.70.
+Warning: Vehicle 'veh319' performs emergency stop at the end of lane '-658614774#0_0' because of a red traffic light (decel=-26.89, offset=1.52), time=1122.30.
+Warning: Vehicle 'veh319' performs emergency braking on lane '17186983_0' with decel=9.00, wished=4.50, severity=1.00, time=1226.00.
+Warning: Vehicle 'veh387' performs emergency braking on lane '921559826#1_1' with decel=9.00, wished=4.50, severity=1.00, time=1360.70.
+Warning: Vehicle 'veh389' performs emergency braking on lane '921559831#1_1' with decel=9.00, wished=4.50, severity=1.00, time=1367.80.
+Warning: Vehicle 'veh352' performs emergency braking on lane '246270792#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1380.50.
+Warning: Vehicle 'veh352' performs emergency braking on lane '246270792#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1380.70.
+Warning: Vehicle 'veh394' performs emergency braking on lane '-387453492#0_1' with decel=9.00, wished=4.50, severity=1.00, time=1392.70.
+Warning: Vehicle 'veh445' performs emergency braking on lane ':cluster_12815211158_12815211159_178364940_7_0' with decel=9.00, wished=4.50, severity=1.00, time=1626.90.
+Warning: Vehicle 'veh445' performs emergency braking on lane ':cluster_12815211158_12815211159_178364940_7_0' with decel=9.00, wished=4.50, severity=1.00, time=1627.10.
+Warning: Vehicle 'veh473' performs emergency braking on lane '-656588508#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1678.40.
+Warning: Vehicle 'veh445' performs emergency braking on lane '-387453492#0_1' with decel=9.00, wished=4.50, severity=1.00, time=1709.10.
+Warning: Vehicle 'veh469' performs emergency braking on lane '-387453492#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1716.20.
+Warning: Vehicle 'veh464' performs emergency braking on lane '-239530587#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1744.00.
+Warning: Vehicle 'veh505' performs emergency braking on lane '57873319#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1775.60.
+Warning: Vehicle 'veh512' performs emergency braking on lane '-146201777#2_2' with decel=9.00, wished=4.50, severity=1.00, time=1800.20.
+Warning: Vehicle 'veh512' performs emergency stop at the end of lane '-146201777#2_2' because of a red traffic light (decel=-23.17, offset=1.15), time=1801.40.
+Warning: Vehicle 'veh497' performs emergency braking on lane ':cluster_7601267236_7601267237_5_0' with decel=9.00, wished=4.50, severity=1.00, time=1885.60.
+Warning: Vehicle 'veh497' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=1886.60.
+Warning: Vehicle 'veh497' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=1886.80.
+Warning: Vehicle 'veh497' performs emergency braking on lane ':cluster_12824065203_12824065232_178357925_5738977923_7_0' with decel=9.00, wished=4.50, severity=1.00, time=1887.00.
+Warning: Vehicle 'veh497' performs emergency braking on lane ':cluster_12824065203_12824065232_178357925_5738977923_7_0' with decel=9.00, wished=4.50, severity=1.00, time=1887.20.
+Warning: Vehicle 'veh541' performs emergency braking on lane '62009434#6_0' with decel=9.00, wished=4.50, severity=1.00, time=1902.10.
+Warning: Vehicle 'veh541' performs emergency stop at the end of lane '62009434#6_0' because of a red traffic light (decel=-20.22, offset=0.49), time=1903.00.
+Warning: Vehicle 'veh511' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1915.00.
+Warning: Vehicle 'veh511' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=1915.70.
+Warning: Vehicle 'veh511' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=1915.90.
+Warning: Vehicle 'veh511' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=1916.10.
+Warning: Vehicle 'veh552' performs emergency braking on lane '1253430321#0_0' with decel=9.00, wished=4.50, severity=1.00, time=1940.80.
+Warning: Vehicle 'veh552' performs emergency stop at the end of lane '1253430321#0_0' because of a red traffic light (decel=-16.21, offset=0.64), time=1942.20.
+Warning: Vehicle 'veh551' performs emergency braking on lane '1365950569#1_0' with decel=9.00, wished=4.50, severity=1.00, time=1986.40.
+Warning: Vehicle 'veh546' performs emergency braking on lane ':cluster_178419853_3649267339_5725939498_8_0' with decel=9.00, wished=4.50, severity=1.00, time=2023.50.
+Warning: Vehicle 'veh597' performs emergency braking on lane '57873318#0_0' with decel=9.00, wished=4.50, severity=1.00, time=2099.00.
+Warning: Vehicle 'veh598' performs emergency braking on lane '1097791279#0_1' with decel=9.00, wished=4.50, severity=1.00, time=2140.40.
+Warning: Vehicle 'veh613' performs emergency braking on lane '17192247#3_0' with decel=9.00, wished=4.50, severity=1.00, time=2155.30.
+Warning: Vehicle 'veh570' performs emergency braking on lane '61831179#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2160.30.
+Warning: Vehicle 'veh621' performs emergency braking on lane '-17175661#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2183.40.
+Warning: Vehicle 'veh623' performs emergency braking on lane '246270794#0_0' with decel=9.00, wished=4.50, severity=1.00, time=2190.40.
+Warning: Vehicle 'veh623' performs emergency braking on lane '-523954507#2_1' with decel=9.00, wished=4.50, severity=1.00, time=2199.10.
+Warning: Vehicle 'veh650' performs emergency braking on lane '-17177841#2_0' with decel=9.00, wished=4.50, severity=1.00, time=2293.90.
+Warning: Vehicle 'veh623' performs emergency braking on lane '17189074#2_0' with decel=9.00, wished=4.50, severity=1.00, time=2301.00.
+Warning: Vehicle 'veh623' performs emergency braking on lane '17189074#2_0' with decel=9.00, wished=4.50, severity=1.00, time=2301.20.
+Warning: Vehicle 'veh623' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=2301.40.
+Warning: Vehicle 'veh623' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=2301.60.
+Warning: Vehicle 'veh623' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=2301.80.
+Warning: Vehicle 'veh656' performs emergency braking on lane '59524953_2' with decel=9.00, wished=4.50, severity=1.00, time=2306.50.
+Warning: Vehicle 'veh656' performs emergency braking on lane '-523954507#2_1' with decel=9.00, wished=4.50, severity=1.00, time=2310.00.
+Warning: Vehicle 'veh642' performs emergency braking on lane '-387453492#0_0' with decel=9.00, wished=4.50, severity=1.00, time=2321.60.
+Warning: Vehicle 'veh613' performs emergency braking on lane '656608902#4_0' with decel=9.00, wished=4.50, severity=1.00, time=2322.50.
+Warning: Vehicle 'veh623' performs emergency braking on lane ':cluster_178419853_3649267339_5725939498_8_0' with decel=9.00, wished=4.50, severity=1.00, time=2324.00.
+Warning: Vehicle 'veh598' performs emergency braking on lane ':cluster_12778912315_245551666_1_0' with decel=9.00, wished=4.50, severity=1.00, time=2340.00.
+Warning: Vehicle 'veh598' performs emergency braking on lane ':cluster_12778912315_245551666_1_0' with decel=9.00, wished=4.50, severity=1.00, time=2340.20.
+Warning: Vehicle 'veh598' performs emergency braking on lane '1141521706#2_0' with decel=9.00, wished=4.50, severity=1.00, time=2340.40.
+Warning: Vehicle 'veh686' performs emergency braking on lane '1356377221#0_2' with decel=9.00, wished=4.50, severity=1.00, time=2411.90.
+Warning: Vehicle 'veh686' performs emergency stop at the end of lane '1356377221#0_2' because of a red traffic light (decel=-18.28, offset=0.03), time=2413.70.
+Warning: Vehicle 'veh663' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2468.70.
+Warning: Vehicle 'veh663' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2468.90.
+Warning: Vehicle 'veh663' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2469.20.
+Warning: Vehicle 'veh663' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2469.40.
+Warning: Vehicle 'veh663' performs emergency braking on lane '656588508#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2469.60.
+Warning: Vehicle 'veh663' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=2469.80.
+Warning: Vehicle 'veh663' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=2470.00.
+Warning: Vehicle 'veh663' performs emergency braking on lane ':13913665968_4_0' with decel=9.00, wished=4.50, severity=1.00, time=2470.20.
+Warning: Vehicle 'veh663' performs emergency braking on lane '656588508#2_0' with decel=9.00, wished=4.50, severity=1.00, time=2470.40.
+Warning: Vehicle 'veh675' performs emergency braking on lane '656608902#4_0' with decel=9.00, wished=4.50, severity=1.00, time=2472.50.
+Warning: Vehicle 'veh675' performs emergency braking on lane '146201777#1_1' with decel=9.00, wished=4.50, severity=1.00, time=2522.70.
+Warning: Vehicle 'veh701' performs emergency braking on lane '17186983_0' with decel=9.00, wished=4.50, severity=1.00, time=2529.50.
+Warning: Vehicle 'veh677' performs emergency braking on lane ':cluster_12824065193_178357926_5056924952_1_0' with decel=9.00, wished=4.50, severity=1.00, time=2533.50.
+Warning: Vehicle 'veh675' performs emergency braking on lane '658614759#1_1' with decel=9.00, wished=4.50, severity=1.00, time=2542.00.
+Warning: Vehicle 'veh733' performs emergency braking on lane '57873318#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2577.20.
+Warning: Vehicle 'veh739' performs emergency braking on lane '-61909709#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2598.30.
+Warning: Vehicle 'veh739' performs emergency stop at the end of lane '-61909709#1_0' because of a red traffic light (decel=-20.78, offset=0.78), time=2599.80.
+Warning: Vehicle 'veh704' performs emergency braking on lane '245887390#0_0' with decel=9.00, wished=4.50, severity=1.00, time=2609.00.
+Warning: Vehicle 'veh704' performs emergency braking on lane '58448890#2_1' with decel=9.00, wished=4.50, severity=1.00, time=2624.80.
+Warning: Vehicle 'veh747' performs emergency braking on lane '61831179#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2688.30.
+Warning: Vehicle 'veh773' performs emergency braking on lane '1571585466#2_0' with decel=9.00, wished=4.50, severity=1.00, time=2717.80.
+Warning: Vehicle 'veh773' performs emergency stop at the end of lane '1571585466#2_0' because of a red traffic light (decel=-20.91, offset=0.57), time=2718.60.
+Warning: Vehicle 'veh781' performs emergency braking on lane '523954507#1_2' with decel=9.00, wished=4.50, severity=1.00, time=2745.90.
+Warning: Vehicle 'veh768' performs emergency braking on lane '-61831177#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2758.30.
+Warning: Vehicle 'veh787' performs emergency braking on lane '658956538#4_0' with decel=9.00, wished=4.50, severity=1.00, time=2767.00.
+Warning: Vehicle 'veh778' performs emergency braking on lane ':cluster_12824065193_178357926_5056924952_1_0' with decel=9.00, wished=4.50, severity=1.00, time=2845.60.
+Warning: Vehicle 'veh762' performs emergency braking on lane '246270792#0_0' with decel=9.00, wished=4.50, severity=1.00, time=2862.70.
+Warning: Vehicle 'veh780' performs emergency braking on lane '61831179#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2865.30.
+Warning: Vehicle 'veh781' performs emergency braking on lane '656608902#4_0' with decel=9.00, wished=4.50, severity=1.00, time=2872.50.
+Warning: Vehicle 'veh822' performs emergency braking on lane '-1356845363#1_0' with decel=9.00, wished=4.50, severity=1.00, time=2890.10.
+Warning: Vehicle 'veh822' performs emergency stop at the end of lane '-1356845363#1_0' because of a red traffic light (decel=-27.21, offset=0.49), time=2890.70.
+Warning: Vehicle 'veh832' performs emergency braking on lane '-146201777#2_2' with decel=9.00, wished=4.50, severity=1.00, time=2925.20.
+Warning: Vehicle 'veh832' performs emergency stop at the end of lane '-146201777#2_2' because of a red traffic light (decel=-23.17, offset=1.15), time=2926.40.
+Warning: Vehicle 'veh820' performs emergency braking on lane '-387453492#0_0' with decel=9.00, wished=4.50, severity=1.00, time=2992.00.
+Warning: Vehicle 'veh852' performs emergency braking on lane '656608906#3_0' with decel=9.00, wished=4.50, severity=1.00, time=2995.50.
+Warning: Vehicle 'veh826' performs emergency braking on lane ':cluster_178419853_3649267339_5725939498_8_0' with decel=9.00, wished=4.50, severity=1.00, time=3021.90.
+Warning: Vehicle 'veh863' performs emergency braking on lane '-657454570#1_1' with decel=9.00, wished=4.50, severity=1.00, time=3120.70.
+Warning: Vehicle 'veh863' performs emergency braking on lane ':cluster_5099748504_5738970254_8555815322_8555815323_6_1' with decel=9.00, wished=4.50, severity=1.00, time=3121.30.
+Warning: Vehicle 'veh890' performs emergency braking on lane '-17186352#1_0' with decel=9.00, wished=4.50, severity=1.00, time=3134.80.
+Warning: Vehicle 'veh887' performs emergency braking on lane ':cluster_178347787_5738961423_5738961424_5738961425_2_1' with decel=9.00, wished=4.50, severity=1.00, time=3156.70.
+Warning: Vehicle 'veh887' performs emergency braking on lane ':cluster_178347787_5738961423_5738961424_5738961425_2_1' with decel=9.00, wished=4.50, severity=1.00, time=3156.90.
+Warning: Vehicle 'veh863' performs emergency braking on lane '-657687595#2_0' with decel=9.00, wished=4.50, severity=1.00, time=3173.30.
+Warning: Vehicle 'veh930' performs emergency braking on lane '246270794#0_0' with decel=9.00, wished=4.50, severity=1.00, time=3269.80.
+Warning: Vehicle 'veh879' performs emergency braking on lane '1141521724_1' with decel=9.00, wished=4.50, severity=1.00, time=3285.50.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=3289.20.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=3289.40.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=3289.70.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=3289.90.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=3290.10.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#8_0' with decel=9.00, wished=4.50, severity=1.00, time=3290.30.
+Warning: Vehicle 'veh931' performs emergency braking on lane ':cluster_12824065203_12824065232_178357925_5738977923_7_0' with decel=9.00, wished=4.50, severity=1.00, time=3290.50.
+Warning: Vehicle 'veh931' performs emergency braking on lane ':cluster_12824065203_12824065232_178357925_5738977923_7_0' with decel=9.00, wished=4.50, severity=1.00, time=3290.70.
+Warning: Vehicle 'veh931' performs emergency braking on lane ':cluster_12824065203_12824065232_178357925_5738977923_7_0' with decel=9.00, wished=4.50, severity=1.00, time=3290.90.
+Warning: Vehicle 'veh931' performs emergency braking on lane '17177121#10_0' with decel=9.00, wished=4.50, severity=1.00, time=3291.20.
+Warning: Vehicle 'veh955' performs emergency braking on lane '-61831177#0_0' with decel=9.00, wished=4.50, severity=1.00, time=3357.70.
+Warning: Vehicle 'veh955' performs emergency stop at the end of lane '-61831177#0_0' because of a red traffic light (decel=-21.65, offset=0.03), time=3359.10.
+Warning: Vehicle 'veh949' performs emergency braking on lane '17178704#5_0' with decel=9.00, wished=4.50, severity=1.00, time=3387.10.
+Warning: Vehicle 'veh930' performs emergency braking on lane '17189074#2_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.00.
+Warning: Vehicle 'veh955' performs emergency braking on lane ':cluster_13276339027_13276339028_1_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.20.
+Warning: Vehicle 'veh930' performs emergency braking on lane '17189074#2_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.20.
+Warning: Vehicle 'veh930' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.40.
+Warning: Vehicle 'veh955' performs emergency braking on lane '248954405#2_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.40.
+Warning: Vehicle 'veh930' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.60.
+Warning: Vehicle 'veh930' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=3391.80.
+Warning: Vehicle 'veh972' performs emergency braking on lane '17186983_0' with decel=9.00, wished=4.50, severity=1.00, time=3448.30.
+Warning: Vehicle 'veh944' performs emergency braking on lane '17189074#2_0' with decel=9.00, wished=4.50, severity=1.00, time=3461.00.
+Warning: Vehicle 'veh944' performs emergency braking on lane ':cluster_12776958292_178329767_5_0' with decel=9.00, wished=4.50, severity=1.00, time=3461.80.
+Warning: Vehicle 'veh979' performs emergency braking on lane '656608902#4_0' with decel=9.00, wished=4.50, severity=1.00, time=3468.50.
+Warning: Vehicle 'veh998' performs emergency braking on lane '-523954507#2_1' with decel=9.00, wished=4.50, severity=1.00, time=3509.30.
+Warning: Vehicle 'veh1007' performs emergency braking on lane '17189074#5_1' with decel=9.00, wished=4.50, severity=1.00, time=3540.50.
+Warning: Vehicle 'veh1007' performs emergency stop at the end of lane '17189074#6_1' because of a red traffic light (decel=-20.78, offset=0.67), time=3542.00.
+Warning: Vehicle 'veh1023' performs emergency braking on lane '-17177121#4_0' with decel=9.00, wished=4.50, severity=1.00, time=3596.70.
+Warning: Vehicle 'veh1011' performs emergency braking on lane '17186983_0' with decel=9.00, wished=4.50, severity=1.00, time=3598.70.
+Warning: Vehicle 'veh1008' performs emergency braking on lane '1195336326#1_0' with decel=9.00, wished=4.50, severity=1.00, time=3674.60.
+Simulation ended at time: 3837.40.
+Reason: All vehicles have left the simulation.
+Performance:
+ Duration: 8.11s
+ Real time factor: 473.461
+ UPS: 220323.380629
+Vehicles:
+ Inserted: 1024
+ Running: 0
+ Waiting: 0
+ Emergency Stops: 15
+ Emergency Braking: 178
+Statistics (avg of 1024):
+ RouteLength: 1410.45
+ Speed: 8.60
+ Duration: 174.39
+ WaitingTime: 61.37
+ TimeLoss: 111.05
+ DepartDelay: 0.14
+DijkstraRouter answered 1024 queries and explored 449.09 edges on average.
+DijkstraRouter spent 0.27s answering queries (0.26ms on average).
